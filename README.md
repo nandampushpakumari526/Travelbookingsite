@@ -1,9 +1,9 @@
 
-# ✈️ TravelGo – Travel Booking Website
+# TravelGo – Travel Booking Website
 
 TravelGo is a responsive travel booking web application built using React.js. It allows users to register, log in, explore travel services, search for flights and buses, book journeys, and manage their bookings in one place.
 
-## 🚀 Features
+## Features
 
 ### 1. User Authentication
 - User Registration with personal details.
@@ -60,7 +60,7 @@ TravelGo is a responsive travel booking web application built using React.js. It
 | Local Storage | Store user and booking data |
 | Vite | Development environment |
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 TravelGo/
@@ -102,7 +102,7 @@ TravelGo/
 └── README.md
 ```
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 ### Step 1: Clone the Repository
 
@@ -146,7 +146,7 @@ TravelGo uses browser Local Storage to store application data.
 | travelgoLoggedIn | Login status |
 | travelgoBookings | Flight and bus booking details |
 
-## 🔐 Authentication Flow
+##  Authentication Flow
 
 1. New users register with their details.
 2. Registration information is stored in Local Storage.
@@ -155,7 +155,7 @@ TravelGo uses browser Local Storage to store application data.
 5. Protected booking pages are accessible after login.
 6. Users can log out from the application.
 
-## 📱 Responsive Design
+##  Responsive Design
 
 TravelGo is designed to work on:
 - Desktop computers
@@ -163,7 +163,7 @@ TravelGo is designed to work on:
 - Tablets
 - Mobile devices
 
-## 🎯 Future Enhancements
+##  Future Enhancements
 
 - Backend integration using Python and Django.
 - Database integration using MySQL.
@@ -174,11 +174,11 @@ TravelGo is designed to work on:
 - User profile editing.
 - Booking history and reports.
 
-## ⚠️ Project Note
+## Project Note
 
 This is a frontend demonstration project. Flight and bus availability is generated using sample data. User and booking information is stored in browser Local Storage. It does not currently provide real-time reservations or actual payment processing.
 
-## 👩‍💻 Developer
+## Developer
 
 **Pushpa Kumari**
 
